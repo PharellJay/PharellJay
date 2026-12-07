@@ -24,6 +24,12 @@ While game development has been a major part of my journey, my interests extend 
 * 🧠 Exploring **software engineering, security, technology, philosophy & ethics**
 * 🔨 Building projects and turning ideas into reality
 
+### ☕ Support My Work
+
+If my projects or tools have been useful to you, you can support my work on Ko-fi. Every contribution helps me spend more time building and learning.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/pharelljay10)
+
 <br />
 
 > *"I know that I know nothing."*
